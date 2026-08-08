@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html, body { height: 100%; }
+body {
+  background: #EFF1F4;
+  color: #0E1116;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.num { font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+
+.eyebrow { font-family: "Archivo", system-ui, sans-serif; font-size: 0.625rem; line-height: .875rem; letter-spacing: .09em; text-transform: uppercase; font-weight: 600; }
+
+*:focus-visible { outline: none; box-shadow: 0 0 0 2px #fff, 0 0 0 4px #6E56CF; border-radius: 4px; }
+
+.ledger-rows > *:nth-child(even):not(:hover) { background-color: #F7FAF7; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 10px; height: 10px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #C2C9D3; border-radius: 99px; border: 3px solid transparent; background-clip: content-box; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
